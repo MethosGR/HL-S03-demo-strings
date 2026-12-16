@@ -1,0 +1,14 @@
+phrase:
+  project_id: 9be9b219adcfa50e7c62d1b89dd55fa9
+  file_format: nested_json
+  push:
+    sources:
+      - file: ./locales/<locale_name>.json
+        params:
+          file_format: nested_json
+          update_translations: true
+  pull:
+    targets:
+      - file: ./locales/<locale_name>.json
+        params:
+          file_format: nested_json
