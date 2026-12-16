@@ -1,0 +1,26 @@
+{
+  "HUDL-S02": {
+    "web": {
+      "upload": {
+        "title": "Upload your game footage"
+      },
+      "clips": {
+        "count": "{count, plural, one {{count} clip} other {{count} clips}}"
+      },
+      "welcome": {
+        "message": "Welcome back, {name}!"
+      }
+    },
+    "mobile": {
+      "share": {
+        "button": "Share clip"
+      },
+      "highlights": {
+        "duration": "Highlights ({minutes} min)"
+      },
+      "notifications": {
+        "new": "{count, plural, one {{count} new notification} other {{count} new notifications}}"
+      }
+    }
+  }
+}
